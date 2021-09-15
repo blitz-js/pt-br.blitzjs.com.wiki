@@ -68,6 +68,7 @@ Se não encontrar alguma palavra, pode adicioná-la. Qualquer dúvida, é só pe
 | serverless             | _serverless_               |                               |
 | set up / setup         | _setup_                    |                               |
 | sign up / signup       | cadastro                   |                               |
+| stable                 | estável                    | _stable_                      |
 | styling (libraries)    | (bibliotecas de) estilo    |                               |
 | templates              | _templates_                |                               |
 | token                  | _token_                    |                               |
