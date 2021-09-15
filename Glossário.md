@@ -72,6 +72,7 @@ Se não encontrar alguma palavra, pode adicioná-la. Qualquer dúvida, é só pe
 | styling (libraries)    | (bibliotecas de) estilo    |                               |
 | templates              | _templates_                |                               |
 | token                  | _token_                    |                               |
+| typesafe               | _typesafe_                 |                               |
 | tutorial               | tutorial                   |                               |
 | user                   | usuário                    | _user_                        |
 | username               | nome de usuário / usuário  | _username_                    |
