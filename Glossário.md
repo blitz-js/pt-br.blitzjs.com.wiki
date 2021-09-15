@@ -31,7 +31,7 @@ Se não encontrar alguma palavra, pode adicioná-la. Qualquer dúvida, é só pe
 | database               | banco de dados             | _database_                    |
 | defaults               | valores padrão             | _defaults_                    |
 | deploy                 | _deploy_                   |                               |
-| end-to-end             | _end-to-end_               |                               |
+| end-to-end             | ponta a ponta              | _end-to-end_                  |
 | (code) execution       | execução (de código)       |                               |
 | feature                | _feature_                  | funcionalidade, característica |
 | fetch (data)           | buscar (dados)             | consultar, _fetch_            |
