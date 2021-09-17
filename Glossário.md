@@ -2,8 +2,6 @@ Essas são as traduções que sugerimos para certos termos técnicos.
 
 A coluna "Outras opções" contém alternativas válidas, mas é preferível utilizar os termos da coluna "Tradução".
 
-Quando uma palavra aparecer em itálico (como _esta_), significa que ela deve ser escrita em itálico.
-
 Se não encontrar alguma palavra, pode adicioná-la. Qualquer dúvida, é só perguntar 😄.
 
 | Original               | Tradução                   | Outras opções                 |
