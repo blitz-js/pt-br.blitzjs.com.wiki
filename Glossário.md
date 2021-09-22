@@ -18,7 +18,7 @@ Se não encontrar alguma palavra, pode adicioná-la. Qualquer dúvida, é só pe
 | client                 | cliente                    | _client_                      |
 | client-side            | lado do cliente            | _client-side_                 |
 | Code of Conduct        | Código de Conduta          |                               |
-| code scaffolding       | _code scaffolding_         |                               |
+| code scaffolding       | geração de código          |                               |
 | codebase               | _codebase_                 |                               |
 | command                | comando                    |                               |
 | community              | comunidade                 |                               |
