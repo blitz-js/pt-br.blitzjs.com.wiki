@@ -25,10 +25,12 @@ Se não encontrar alguma palavra, pode adicioná-la. Qualquer dúvida, é só pe
 | components             | componentes                |                               |
 | configuration          | configuração               |                               |
 | convension             | convenção                  |                               |
+| cron jobs              | _cron jobs_                |                               |
 | data layer             | camada de dados            | _data layer_                  |
 | database               | banco de dados             | _database_                    |
 | defaults               | valores padrão             | _defaults_                    |
 | deploy                 | _deploy_                   |                               |
+| downtime               | tempo de queda             | _downtime_                    |
 | end-to-end             | ponta a ponta              | _end-to-end_                  |
 | (code) execution       | execução (de código)       |                               |
 | feature                | _feature_                  | funcionalidade, característica |
@@ -66,6 +68,7 @@ Se não encontrar alguma palavra, pode adicioná-la. Qualquer dúvida, é só pe
 | serverless             | _serverless_               |                               |
 | set up / setup         | _setup_                    |                               |
 | sign up / signup       | cadastro                   |                               |
+| software               | _software_                 |                               |
 | stable                 | estável                    | _stable_                      |
 | styling (libraries)    | (bibliotecas de) estilo    |                               |
 | templates              | _templates_                |                               |
