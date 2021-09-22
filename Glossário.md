@@ -64,6 +64,7 @@ Se não encontrar alguma palavra, pode adicioná-la. Qualquer dúvida, é só pe
 | runtime                | tempo de execução          | _runtime_                     |
 | scalable               | escalável                  |                               |
 | scale                  | escalar                    |                               |
+| schema                 | _schema_                   |                               |
 | server                 | servidor                   |                               |
 | serverless             | _serverless_               |                               |
 | set up / setup         | _setup_                    |                               |
